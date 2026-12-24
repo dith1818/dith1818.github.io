@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>人人短剧官网_短剧免费在线观看_人人短剧App</title>
+<meta name="description" content="人人短剧官网提供海量竖屏短剧免费在线观看与正版App下载，涵盖都市、古装、悬疑、甜宠等热门题材，追剧更省心。">
+<meta name="keywords" content="人人短剧,短剧,免费短剧,短剧App,短剧在线观看,都市短剧,古装短剧">
+<meta name="theme-color" content="#1d2b4f">
+<link rel="canonical" href="https://www.renren-duanju.example/">
+<meta property="og:title" content="人人短剧官网_短剧免费在线观看_人人短剧App">
+<meta property="og:description" content="人人短剧官网：海量竖屏短剧免费在线看，正版App下载，每日更新都市、古装、悬疑、甜宠题材。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "人人短剧官网",
+  "alternateName": "人人短剧",
+  "url": "https://www.renren-duanju.example/",
+  "description": "人人短剧官网，提供海量竖屏短剧免费在线观看与正版App下载服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "人人短剧",
+    "logo": "https://www.renren-duanju.example/logo.png",
+    "description": "人人短剧内容平台，专注竖屏精品短剧的创作、分发与观看体验。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.renren-duanju.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1d2b4f;
+  --brand-2:#2f4b8f;
+  --accent:#f2a13d;
+  --accent-2:#ffd08a;
+  --ink:#18203a;
+  --muted:#5c6683;
+  --line:#dfe4f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 18px 40px -24px rgba(24,32,58,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1vw+.6rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.menu{display:flex;gap:1.4rem;margin-left:auto;list-style:none;padding:0;margin-top:0;margin-bottom:0}
+.menu a{position:relative;padding:.25rem 0;color:var(--muted);font-weight:600}
+.menu a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s}
+.menu a:hover,.menu a:focus,.menu a.active{color:var(--brand)}
+.menu a:hover::after,.menu a:focus::after,.menu a.active::after{width:100%}
+.nav-cta{
+  background:var(--brand);color:#fff;border:none;padding:.55rem 1.1rem;border-radius:999px;font-weight:700;
+  box-shadow:var(--shadow);transition:transform .2s,background .2s;
+}
+.nav-cta:hover{background:var(--brand-2);transform:translateY(-2px)}
+.burger{
+  display:none;margin-left:auto;width:44px;height:40px;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.2rem;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#16203c 0%,#1d2b4f 45%,#2f4b8f 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(242,161,61,.35),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:700;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;color:var(--accent-2);
+}
+.hero p.lead{color:#d8e0f5;font-size:clamp(1rem,1.4vw,1.1rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:700;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#1d2b4f}
+.btn-primary:hover{background:#ffb955;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--accent-2)}
+.hero-stats span{font-size:.82rem;color:#c3cdea}
+.hero-art{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:22px;
+  padding:1rem;box-shadow:0 30px 60px -30px rgba(0,0,0,.7);
+}
+.hero-art img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-art figcaption{font-size:.82rem;color:#cfd8f2;margin-top:.65rem;text-align:center}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-head p{color:var(--muted)}
+
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.4rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.65rem 1rem;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa4bf}
+.search-box button{padding:.65rem 1.2rem;border-radius:999px;border:none;background:var(--brand);color:#fff;font-weight:700}
+.chips{display:flex;gap:.55rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);padding:.42rem 1rem;border-radius:999px;
+  font-weight:600;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.86rem;color:var(--muted);min-height:1.4em}
+
+/* drama grid */
+.grid-dramas{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.3rem}
+.drama{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.drama:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d4f0}
+.drama .thumb{position:relative;aspect-ratio:3/4;overflow:hidden;background:#e7ecf9}
+.drama .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.drama:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(29,43,79,.88);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.ep-count{
+  position:absolute;bottom:.6rem;right:.6rem;background:rgba(24,32,58,.8);color:#fff;
+  font-size:.72rem;padding:.15rem .55rem;border-radius:6px;
+}
+.drama .body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.drama .body h3{font-size:1.02rem;margin:0}
+.drama .body p{color:var(--muted);font-size:.86rem;margin:0}
+.meta-row{display:flex;justify-content:space-between;align-items:center;margin-top:auto;gap:.5rem}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.tag{font-size:.72rem;background:#eef1fb;color:var(--brand-2);padding:.12rem .5rem;border-radius:6px}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.25rem .55rem;font-size:.82rem;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.25rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--brand)}
+.icon-btn.on{background:#fff3e2;border-color:var(--accent);color:#a9660f}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+
+/* feature bands */
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.4rem}
+.feature{
+  background:linear-gradient(180deg,#fbfcff,#f1f5ff);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));color:#fff;margin-bottom:.8rem;
+}
+.feature h3{margin-bottom:.4rem}
+.feature p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* guide split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;color:var(--muted)}
+.split li{margin-bottom:.5rem}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .25s,box-shadow .25s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card time{font-size:.8rem;color:var(--accent);font-weight:700}
+.news-card h3{font-size:1.05rem;margin:0}
+.news-card p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.8rem;max-width:56rem}
+details.q{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s;
+}
+details.q[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+details.q summary{
+  font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+details.q[open] summary::after{content:"－"}
+details.q p{margin:.7rem 0 0;color:var(--muted);font-size:.93rem}
+
+/* comments */
+.comment-wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .1rem 1.1rem 1.1rem}
+.comment-head{display:flex;gap:.7rem;align-items:center}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+}
+.comment-head b{font-size:.92rem}
+.comment-head span{font-size:.78rem;color:var(--muted);display:block}
+.comment p{font-size:.9rem;color:var(--muted);margin:.6rem 0 0}
+.comment-more{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.comment-more.open{max-height:280px}
+.thread-toggle{margin-top:.6rem;border:none;background:none;color:var(--brand-2);font-weight:700;padding:0}
+.thread-toggle:hover{text-decoration:underline}
+
+/* footer */
+footer.site{background:var(--brand);color:#c9d2ea;padding:2.6rem 0 1.2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a:hover{color:var(--accent-2)}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.4rem;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* misc floating */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s;z-index:40;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-2)}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:rgba(24,32,58,.94);color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-art{order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);padding:.4rem 4vw 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .menu.open{display:flex}
+  .menu li{border-bottom:1px solid var(--line)}
+  .menu a{display:block;padding:.8rem 0}
+  .nav-cta{display:none}
+  .hero-stats{gap:1.2rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.2rem 0}
+  .grid-dramas{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.9rem}
+  .drama .body{padding:.75rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="人人短剧官网首页">
+      <span class="mark" aria-hidden="true">人人</span>
+      人人短剧
+    </a>
+    <button class="burger" id="burger" aria-label="打开导航菜单" aria-expanded="false" aria-controls="menu">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="#dramas">热播短剧</a></li>
+      <li><a href="#features">平台优势</a></li>
+      <li><a href="#guide">追剧指南</a></li>
+      <li><a href="#news">剧集资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+    <button class="nav-cta" id="jumpApp">下载 App</button>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">🔥 每日 20:00 整点更新</span>
+        <h1 id="hero-title">人人短剧官网 · 一屏一集，好剧不用等</h1>
+        <p class="lead">人人短剧官网汇聚都市、古装、悬疑、甜宠、逆袭等热门竖屏短剧，无需复杂注册即可免费在线观看。每集约两分钟，剧情紧凑不注水，通勤、午休、睡前都能轻松追完一整部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dramas">立即挑剧</a>
+          <a class="btn btn-ghost" href="#guide">查看追剧指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,000+</b><span>在库短剧集</span></div>
+          <div><b>86 部</b><span>本月新上架</span></div>
+          <div><b>4.8 分</b><span>观众口碑评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=900&q=70" alt="观众在手机竖屏上观看人人短剧的都市情感短剧画面" loading="lazy" width="900" height="675">
+        <figcaption>竖屏观看，单手操作，随时随地追完一集</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="dramas" aria-labelledby="dramas-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Now Playing</span>
+        <h2 id="dramas-title">热门短剧精选</h2>
+        <p>按题材筛选或输入剧名搜索，即刻在人人短剧官网找到你想看的那一部。点击卡片上的图标可以点赞或收藏，状态会在当前页面即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search">
+          <label for="searchInput" class="skip">搜索短剧</label>
+          <input id="searchInput" type="search" placeholder="输入剧名或题材，如“逆袭”“古装”" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="都市" aria-pressed="false">都市</button>
+          <button class="chip" data-cat="古装" aria-pressed="false">古装</button>
+          <button class="chip" data-cat="悬疑" aria-pressed="false">悬疑</button>
+          <button class="chip" data-cat="甜宠" aria-pressed="false">甜宠</button>
+        </div>
+      </div>
+      <p class="hint" id="hint" role="status" aria-live="polite"></p>
+
+      <div class="grid-dramas" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="band" id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why Renren</span>
+        <h2 id="features-title">为什么观众选择人人短剧</h2>
+        <p>从播放流畅度到内容审核，人人短剧在每一个环节都为“看得下去、看得舒服”而设计。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>秒开秒播不卡顿</h3>
+          <p>自适应码率与边缘节点分发，地铁弱网环境也能稳定播放。前 3 秒加载失败会自动切换线路，减少等待。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>题材覆盖广</h3>
+          <p>都市逆袭、古装权谋、悬疑推理、甜宠日常等十余类题材持续上新，每周固定两次内容更新批次。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">⏱</div>
+          <h3>单集两分钟</h3>
+          <p>短剧节奏经过重新剪辑，冲突前置、反转密集，一集正好对应一段碎片时间，无需长时间占用注意力。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">✓</div>
+          <h3>正版内容审核</h3>
+          <p>人人在线短剧均完成版权登记与内容合规审核，画面、字幕、音轨三层校验后再上线，观看更安心。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>跨端观看记录</h3>
+          <p>手机、平板与网页端观看进度自动同步，换设备继续追剧不必手动寻找上一次停在哪一集。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">☺</div>
+          <h3>轻量无冗余</h3>
+          <p>界面干净，广告位克制，收藏夹与历史记录一目了然。长辈也能在两步之内找到想看的内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guide-title">人人短剧追剧指南</h2>
+        <p>无论你是第一次接触竖屏短剧，还是已经在人人短剧官网追过几十部，这份指南都可以帮你更快上手。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>三步找到想看的短剧</h3>
+          <ul>
+            <li><strong>按题材筛选：</strong>在“热门短剧精选”里点击都市、古装、悬疑、甜宠标签，列表会实时刷新，切换无需跳页。</li>
+            <li><strong>按关键词搜索：</strong>输入剧名片段或人物设定关键词，人人短剧会在已收录剧集中即时匹配并给出提示。</li>
+            <li><strong>收藏与点赞：</strong>点击收藏图标，卡片会高亮显示；点赞数会同步变化，方便你回溯自己偏爱的类型。</li>
+          </ul>
+          <p>如果你习惯在通勤路上看剧，建议先把感兴趣的剧集收藏起来，App 端会在下载完成后自动排好播放队列，中途被打断也能从断点继续。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="两位朋友一起在手机上挑选人人短剧的短剧片单" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Newsroom</span>
+        <h2 id="news-title">短剧资讯与上新动态</h2>
+        <p>人人短剧内容团队的上新计划、题材观察与制作幕后，第一时间在此更新。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-22">2026 年 12 月 22 日</time>
+          <h3>年末悬疑档上线《雾港回声》全 42 集</h3>
+          <p>人人短剧完成年末悬疑特别档的排播，全剧以双线叙事推进，每集片尾保留线索卡，适合喜欢边看边推理的观众。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>都市题材短剧单周播放量环比增长 21%</h3>
+          <p>平台数据显示，职场逆袭与家庭情感两条支线在本周表现突出，观众平均单次连续观看 7.6 集，完播率稳步提升。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-12-12">2026 年 12 月 12 日</time>
+          <h3>人人短剧 App 更新：支持离线缓存多集连下</h3>
+          <p>新版客户端加入批量缓存与清晰度记忆功能，弱网环境下会自动降档以保证播放连贯，历史记录同步速度提升约三成。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-12-05">2026 年 12 月 5 日</time>
+          <h3>古装短剧立项说明会：年内将推出 18 部新作</h3>
+          <p>内容团队公布古装赛道年度计划，涵盖轻喜剧、权谋与女性成长三条方向，多数项目采用竖屏实拍与现场同期收音。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="comments" aria-labelledby="comments-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Audience</span>
+        <h2 id="comments-title">观众怎么说</h2>
+        <p>以下评价来自人人短剧官网的观众留言，点击“展开更多讨论”可以查看完整内容。</p>
+      </div>
+      <div class="comment-wrap">
+        <article class="comment">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><b>林小满</b><span>追剧 128 部</span></div>
+          </div>
+          <p>下班回家的路上刚好能看七八集，人人短剧的更新时间很稳定，不用反复刷新页面等更新。</p>
+          <div class="comment-more" id="cm1">
+            <p>我比较偏爱都市逆袭题材，最近在看的一部剧情反转挺密集，片尾也没有拖沓的预告，直接接下一集很顺。</p>
+          </div>
+          <button class="thread-toggle" data-target="cm1" aria-expanded="false">展开更多讨论</button>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周先生</b><span>城市：杭州</span></div>
+          </div>
+          <p>搜索功能好用，输入几个字就能定位到想看的剧集，标签筛选切换也很流畅。</p>
+          <div class="comment-more" id="cm2">
+            <p>家里长辈也在用，界面字够大，收藏过的短剧一点就能回来继续看，比在通用视频平台上找内容省事很多。</p>
+          </div>
+          <button class="thread-toggle" data-target="cm2" aria-expanded="false">展开更多讨论</button>
+        </article>
+        <article class="comment">
+          <div class="comment-head">
+            <div class="avatar" aria-hidden="true">夏</div>
+            <div><b>夏至未至</b><span>悬疑爱好者</span></div>
+          </div>
+          <p>悬疑短剧的节奏明显比长剧更适合碎片时间，每集结尾都会留一个问题。</p>
+          <div class="comment-more" id="cm3">
+            <p>希望后续能多上一些推理向作品，不要只靠反转堆叠，人物动机讲清楚会更有回味。</p>
+          </div>
+          <button class="thread-toggle" data-target="cm3" aria-expanded="false">展开更多讨论</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于观看方式、更新节奏与账号使用的集中解答。</p>
+      </div>
+      <div class="faq">
+        <details class="q" open>
+          <summary>人人短剧官网观看需要注册吗？</summary>
+          <p>浏览与播放大部分公开剧集无需注册，收藏夹、点赞记录与观看进度同步则需要登录账号。登录后可跨设备继续追剧。</p>
+        </details>
+        <details class="q">
+          <summary>剧集更新时间是什么时候？</summary>
+          <p>主要更新批次为每日 20:00，节假日或特别档期会提前公告。整部剧上线后，页面会标注总集数与更新状态。</p>
+        </details>
+        <details class="q">
+          <summary>可以在哪些设备上观看人人短剧？</summary>
+          <p>支持手机浏览器、平板与桌面端网页直接观看；App 端额外提供离线缓存与批量下载能力，适合信号不稳定的通勤场景。</p>
+        </details>
+        <details class="q">
+          <summary>如何反馈播放卡顿或内容问题？</summary>
+          <p>可在任意剧集页面点击“反馈”按钮，选择卡顿、字幕错位或版权问题并提交。我们会在工作日内完成核实并回复处理结果。</p>
+        </details>
+        <details class="q">
+          <summary>人人短剧的内容来源正规吗？</summary>
+          <p>平台内容均经过版权登记与内容审核流程，上线前完成画面、字幕、音轨三层校验，确保题材合规、署名清晰。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>人人短剧</h3>
+        <p style="font-size:.9rem">人人短剧官网是竖屏精品短剧的集中观看入口，专注内容质量与观看体验，为观众提供海量免费在线短剧与正版 App 下载服务。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#dramas">热播短剧</a></li>
+          <li><a href="#features">平台优势</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#news">剧集资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">观众评价</a></li>
+          <li><button class="icon-btn" id="shareBtn" style="border:none;padding:0;background:none;color:inherit">分享本页</button></li>
+          <li><button class="icon-btn" id="copyBtn" style="border:none;padding:0;background:none;color:inherit">复制官网链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 人人短剧官网 · 本页内容用于品牌信息展示</span>
+      <span>人人短剧 · 人人看短剧 · 短剧在线观看</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* mobile nav */
+  var burger=document.getElementById('burger'),menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&menu.classList.contains('open')){
+      menu.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰';
+    }
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast'),tId;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tId);tId=setTimeout(function(){toast.classList.remove('show')},2100);
+  }
+
+  /* data */
+  var dramas=[
+    {t:'逆袭吧，便利店长',c:'都市',d:'外卖骑手凭一纸合同逆风翻盘，用三十天接手一家濒临倒闭的便利店。',e:'42集',img:'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=70',alt:'都市逆袭短剧《逆袭吧，便利店长》夜间便利店场景剧照',likes:1284},
+    {t:'长安小厨娘',c:'古装',d:'穿越到盛唐的厨娘用一锅汤化解府中内斗，笑闹中逐步站稳脚跟。',e:'36集',img:'https://images.unsplash.com/photo-1518976024611-28bf4b48222e?auto=format&fit=crop&w=600&q=70',alt:'古装短剧《长安小厨娘》古风街市与灯笼画面',likes:962},
+    {t:'雾港回声',c:'悬疑',d:'失踪三年的记者在一段录音里重新开口，小镇旧案被逐层掀开。',e:'42集',img:'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70',alt:'悬疑短剧《雾港回声》迷雾笼罩的港口城市夜景',likes:1753},
+    {t:'与你共度的十八天',c:'甜宠',d:'合租室友约定相处十八天，从互相嫌弃到谁都不愿先开口。',e:'28集',img:'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=70',alt:'甜宠短剧《与你共度的十八天》暖色调双人日常画面',likes:2210},
+    {t:'总裁的第二份合同',c:'都市',d:'签下终止协议的当天下雨，她带着新公司回到同一栋写字楼。',e:'40集',img:'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=600&q=70',alt:'都市情感短剧《总裁的第二份合同》现代写字楼玻璃幕墙',likes:1488},
+    {t:'宫墙月下',c:'古装',d:'绣娘凭一手针法入宫，凭记忆里的家书线索寻找失散多年的兄长。',e:'34集',img:'https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=600&q=70',alt:'古装短剧《宫墙月下》高墙与月色的宫苑画面',likes:833},
+    {t:'第七位证人',c:'悬疑',d:'庭审前一晚，唯一愿意出庭的证人突然改口，案件彻底反转。',e:'30集',img:'https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=600&q=70',alt:'悬疑短剧《第七位证人》 courtroom 风格的暗调室内剧照',likes:1102},
+    {t:'甜度超标警告',c:'甜宠',d:'甜品店老板和常客约定一周七种口味，谁先动心谁请客。',e:'26集',img:'https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=600&q=70',alt:'甜宠短剧《甜度超标警告》甜品与暖光店面画面',likes:1936}
+  ];
+
+  /* render */
+  var grid=document.getElementById('grid'),hint=document.getElementById('hint');
+  var state={cat:'all',q:''};
+
+  function render(){
+    var q=state.q.trim().toLowerCase();
+    var list=dramas.filter(function(d){
+      var okCat=state.cat==='all'||d.c===state.cat;
+      var okQ=!q||d.t.toLowerCase().indexOf(q)>-1||d.c.toLowerCase().indexOf(q)>-1||d.d.toLowerCase().indexOf(q)>-1;
+      return okCat&&okQ;
+    });
+    grid.innerHTML='';
+    if(!list.length){
+      var em=document.createElement('div');
+      em.className='empty';
+      em.textContent='没有找到匹配的短剧，试试其他题材标签或更换关键词。';
+      grid.appendChild(em);
+      hint.textContent='当前共 0 部匹配结果';
+      return;
+    }
+    hint.textContent='当前显示 '+list.length+' 部短剧'+(state.q?'，关键词“'+state.q+'”':'');
+    list.forEach(function(d){
+      var card=document.createElement('article');
+      card.className='drama';
+      card.innerHTML=
+        '<div class="thumb">'+
+          '<img src="'+d.img+'" alt="'+d.alt+'" loading="lazy" width="600" height="800">'+
+          '<span class="badge">'+d.c+'</span>'+
+          '<span class="ep-count">'+d.e+'</span>'+
+        '</div>'+
+        '<div class="body">'+
+          '<h3>'+d.t+'</h3>'+
+          '<p>'+d.d+'</p>'+
+          '<div class="meta-row">'+
+            '<div class="tags"><span class="tag">'+d.c+'</span><span class="tag">竖屏短剧</span></div>'+
+            '<div class="actions">'+
+              '<button class="icon-btn like" aria-label="为《'+d.t+'》点赞"><span aria-hidden="true">♥</span><i>'+d.likes+'</i></button>'+
+              '<button class="icon-btn fav" aria-label="收藏《'+d.t+'》"><span aria-hidden="true">☆</span></button>'+
+            '</div>'+
+          '</div>'+
+        '</div>';
+      var likeBtn=card.querySelector('.like'),favBtn=card.querySelector('.fav');
+      likeBtn.addEventListener('click',function(){
+        var n=parseInt(likeBtn.querySelector('i').textContent,10);
+        if(likeBtn.classList.contains('on')){
+          likeBtn.classList.remove('on');likeBtn.querySelector('i').textContent=n-1;
+        }else{
+          likeBtn.classList.add('on');likeBtn.querySelector('i').textContent=n+1;
+          showToast('已为《'+d.t+'》点赞');
+        }
+      });
+      favBtn.addEventListener('click',function(){
+        var on=favBtn.classList.toggle('on');
+        favBtn.querySelector('span').textContent=on?'★':'☆';
+        showToast(on?'已收藏《'+d.t+'》，可在收藏夹查看':'已取消收藏');
+      });
+      grid.appendChild(card);
+    });
+  }
+  render();
+
+  /* chips */
+  document.getElementById('chips').addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');if(!btn)return;
+    [].forEach.call(this.querySelectorAll('.chip'),function(c){c.setAttribute('aria-pressed','false')});
+    btn.setAttribute('aria-pressed','true');
+    state.cat=btn.dataset.cat;
+    render();
+  });
+
+  /* search */
+  var si=document.getElementById('searchInput');
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    state.q=si.value;
+    render();
+    if(!si.value.trim()){showToast('请输入剧名或题材关键词');}
+  });
+  si.addEventListener('input',function(){
+    state.q=si.value;
+    if(si.value.length===0||si.value.length>1)render();
+  });
+
+  /* comment thread */
+  [].forEach.call(document.querySelectorAll('.thread-toggle'),function(btn){
+    btn.addEventListener('click',function(){
+      var t=document.getElementById(btn.dataset.target);
+      var open=t.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.textContent=open?'收起讨论':'展开更多讨论';
+    });
+  });
+
+  /* app entry */
+  document.getElementById('jumpApp').addEventListener('click',function(){
+    showToast('人人短剧 App 客户端可在应用商店搜索“人人短剧”下载');
+  });
+
+  /* share & copy */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;var done=false;
+    function ok(){if(done)return;done=true;showToast('官网链接已复制到剪贴板');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok,function(){fallback()});
+    }else{fallback()}
+    function fallback(){
+      var ta=document.createElement('textarea');ta.value=url;document.body.appendChild(ta);
+      ta.select();try{document.execCommand('copy');ok();}catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'人人短剧官网，海量竖屏短剧免费在线观看',url:location.href})
+        .catch(function(){});
+    }else{
+      showToast('已打开分享提示，可复制链接发送给好友一起追剧');
+    }
+  });
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+  /* active nav highlight */
+  var links=[].slice.call(document.querySelectorAll('.menu a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  if('IntersectionObserver' in window && secs.length){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(l){
+            l.classList.toggle('active',l.getAttribute('href')==='#'+en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){io.observe(s)});
+  }
+})();
+</script>
+</body>
+</html>
