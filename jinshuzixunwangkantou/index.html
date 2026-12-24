@@ -1,0 +1,1228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金属资讯网_有色金属行情分析_铜铝钢材价格走势</title>
+<meta name="description" content="金属资讯网提供有色金属、黑色金属与贵金属实时行情、价格走势分析、产业链数据与行业要闻，助您把握铜、铝、钢、镍等品种的市场脉搏。">
+<meta name="keywords" content="金属资讯网,有色金属行情,铜价走势,铝价分析,钢材价格,镍锂钴价格,贵金属行情">
+<meta name="author" content="金属资讯网">
+<meta property="og:title" content="金属资讯网_有色金属行情分析_铜铝钢材价格走势">
+<meta property="og:description" content="金属资讯网提供有色金属、黑色金属与贵金属实时行情、价格走势分析与产业链数据。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="金属资讯网">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b3a5c'/%3E%3Cpath d='M14 42 L26 18 L38 42 M22 34 H42 M44 18 V46 M44 46 L54 46' stroke='%23f0b429' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1b3a5c;
+  --brand-2:#2b5f8e;
+  --brand-soft:#e8f0f7;
+  --gold:#d99a12;
+  --gold-soft:#fdf3dd;
+  --up:#c0392b;
+  --down:#1e8e5a;
+  --ink:#1c2530;
+  --ink-2:#3d4a59;
+  --muted:#6b7887;
+  --line:#dce4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 2px 10px rgba(27,58,92,.08);
+  --shadow-lg:0 10px 30px rgba(27,58,92,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--gold);}
+ul{margin:0;padding:0;list-style:none;}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:min(1200px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:999;}
+.skip-link:focus{left:8px;top:8px;}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--brand);color:#cfe0ef;font-size:.8rem;
+  padding:.35em 0;
+}
+.topbar .container{display:flex;flex-wrap:wrap;gap:.8em;justify-content:space-between;align-items:center;}
+.topbar strong{color:#fff;}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 8px rgba(27,58,92,.06);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.22rem;font-weight:800;color:var(--brand);
+  letter-spacing:.5px;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;background:var(--brand);
+  display:grid;place-items:center;color:var(--gold);font-size:1rem;font-weight:800;
+  box-shadow:inset 0 0 0 2px rgba(240,180,41,.35);
+}
+.logo span.accent{color:var(--gold);}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand);font-size:1rem;padding:.45em .8em;border-radius:10px;cursor:pointer;
+}
+nav.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.5em .8em;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s,transform .2s;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand);transform:translateY(-1px);}
+nav.main-nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* 首屏 */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(217,154,18,.35),transparent 60%),
+    linear-gradient(140deg,#12283d 0%,#1b3a5c 42%,#2b5f8e 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 46px),
+                   repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 46px);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:3.2rem 0 2.6rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.9vw,2.6rem);
+  letter-spacing:.5px;margin-bottom:.7rem;
+}
+.hero h1 em{font-style:normal;color:var(--gold);}
+.hero p.lead{color:#d7e5f2;font-size:clamp(.95rem,1.6vw,1.06rem);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;
+  padding:.68em 1.35em;border-radius:11px;font-weight:700;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-gold{background:var(--gold);color:#2a1f04;box-shadow:0 6px 18px rgba(217,154,18,.35);}
+.btn-gold:hover{background:#f0b429;color:#2a1f04;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px);}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px);}
+
+/* 行情面板 */
+.quote-panel{
+  background:rgba(255,255,255,.97);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;color:var(--ink);box-shadow:var(--shadow-lg);
+  border-top:4px solid var(--gold);
+}
+.quote-panel h2{font-size:1rem;color:var(--brand);margin-bottom:.6rem;display:flex;justify-content:space-between;align-items:center;}
+.quote-panel h2 small{font-weight:500;color:var(--muted);font-size:.75rem;}
+.quote-list{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;}
+.quote-item{
+  background:var(--bg);border:1px solid var(--line);border-radius:11px;
+  padding:.55rem .7rem;display:flex;justify-content:space-between;align-items:center;gap:.5rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.quote-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);transform:translateY(-2px);}
+.quote-item .name{font-weight:700;font-size:.9rem;}
+.quote-item .unit{display:block;font-size:.72rem;color:var(--muted);font-weight:400;}
+.quote-item .val{text-align:right;font-variant-numeric:tabular-nums;}
+.quote-item .price{display:block;font-weight:800;font-size:.92rem;}
+.quote-item .chg{font-size:.74rem;font-weight:700;}
+.chg.up{color:var(--up);}
+.chg.down{color:var(--down);}
+.quote-note{margin:.7rem 0 0;font-size:.75rem;color:var(--muted);}
+
+/* 通用区块 */
+section{padding:3rem 0;}
+.section-head{margin-bottom:1.6rem;max-width:44em;}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.5px;
+  color:var(--gold);text-transform:uppercase;margin-bottom:.35rem;
+}
+.section-head p{color:var(--muted);margin:.5rem 0 0;}
+.alt{background:#fff;}
+
+/* 数据条 */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.8rem 0;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat-num{
+  font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:var(--brand);
+  font-variant-numeric:tabular-nums;
+}
+.stat-num i{font-style:normal;color:var(--gold);font-size:.6em;}
+.stat-label{font-size:.86rem;color:var(--muted);}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem;}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:.35rem .6rem;flex:1 1 240px;max-width:380px;
+}
+.search-box input{
+  border:0;outline:0;font:inherit;font-size:.92rem;flex:1;color:var(--ink);
+  background:transparent;padding:.3rem .2rem;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.35em .9em;
+  font:inherit;font-size:.85rem;font-weight:700;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2);}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;}
+.tag{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35em 1em;font-size:.85rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-hint{font-size:.84rem;color:var(--muted);margin-bottom:.8rem;}
+.empty-tip{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--muted);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;
+}
+
+/* 资讯卡片 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c5d6e6;}
+.card figure{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--brand-soft);}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover figure img{transform:scale(1.05);}
+.card .cat{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,58,92,.9);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2em .7em;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.02rem;margin-bottom:.35rem;}
+.card-body h3 a{color:var(--ink);}
+.card-body h3 a:hover{color:var(--brand-2);}
+.card-meta{font-size:.76rem;color:var(--muted);margin-bottom:.4rem;}
+.card-body p{font-size:.89rem;color:var(--ink-2);margin:0 0 .9rem;flex:1;}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:.5rem;border-top:1px solid var(--line);padding-top:.65rem;}
+.card-foot .actions{display:flex;gap:.45rem;}
+.icon-btn{
+  background:var(--bg);border:1px solid var(--line);border-radius:9px;
+  font:inherit;font-size:.79rem;color:var(--ink-2);padding:.32em .7em;
+  cursor:pointer;display:inline-flex;align-items:center;gap:.3em;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand);}
+.icon-btn.liked{background:#fdeceb;border-color:#f0b3ad;color:var(--up);}
+.icon-btn.saved{background:var(--gold-soft);border-color:#e6c476;color:#8a6300;}
+.card .detail-toggle{
+  background:none;border:0;font:inherit;font-size:.82rem;font-weight:700;
+  color:var(--brand-2);cursor:pointer;padding:0;
+}
+.card .detail-toggle:hover{color:var(--gold);}
+.card .detail{display:none;margin-top:.7rem;font-size:.86rem;color:var(--ink-2);background:var(--bg);border-radius:10px;padding:.75rem .85rem;}
+.card .detail.open{display:block;}
+
+/* 品种解析 */
+.analysis-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.analysis-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.analysis-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.analysis-card h3{color:var(--brand);display:flex;align-items:center;gap:.5rem;margin-bottom:.5rem;}
+.analysis-card h3::before{
+  content:"";width:8px;height:18px;border-radius:3px;background:var(--gold);display:inline-block;
+}
+.analysis-card p{font-size:.92rem;color:var(--ink-2);}
+.mini-table{width:100%;border-collapse:collapse;font-size:.86rem;margin-top:.6rem;}
+.mini-table th,.mini-table td{border-bottom:1px solid var(--line);padding:.45rem .3rem;text-align:left;}
+.mini-table th{color:var(--muted);font-weight:600;font-size:.8rem;}
+.mini-table td:last-child,.mini-table th:last-child{text-align:right;font-variant-numeric:tabular-nums;}
+
+/* 产业链 */
+.chain{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.chain-step{
+  background:linear-gradient(180deg,#fff,var(--brand-soft));
+  border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.1rem 1.2rem;position:relative;
+  transition:transform .22s,box-shadow .22s;
+}
+.chain-step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.chain-step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.6rem;font-weight:800;color:var(--gold);opacity:.85;line-height:1;
+}
+.chain-step h3{font-size:1rem;color:var(--brand);margin:.35rem 0 .4rem;}
+.chain-step p{font-size:.85rem;color:var(--ink-2);margin:0;}
+
+/* 图文特色 */
+.feature{
+  display:grid;grid-template-columns:1.05fr 1fr;gap:2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:18px;
+  padding:1.6rem;box-shadow:var(--shadow);
+}
+.feature figure{margin:0;border-radius:14px;overflow:hidden;}
+.feature figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.feature ul.checklist{display:grid;gap:.6rem;margin:1rem 0 0;}
+.checklist li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2);align-items:flex-start;}
+.checklist li::before{
+  content:"✓";color:#fff;background:var(--brand-2);border-radius:50%;
+  width:1.25em;height:1.25em;flex:0 0 auto;display:grid;place-items:center;
+  font-size:.72rem;font-weight:800;margin-top:.28em;
+}
+
+/* 专家 */
+.experts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+.expert{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;transition:transform .22s,box-shadow .22s;
+}
+.expert:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.expert img{width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid var(--gold-soft);}
+.expert h3{font-size:1rem;color:var(--brand);}
+.expert .role{font-size:.8rem;color:var(--gold);font-weight:700;margin-bottom:.4rem;}
+.expert p{font-size:.85rem;color:var(--ink-2);}
+.expert .btn{margin-top:.3rem;font-size:.83rem;padding:.5em 1.1em;}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,40,61,.6);backdrop-filter:blur(2px);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:200;
+}
+.modal-mask.open{display:flex;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.5rem 1.6rem;box-shadow:var(--shadow-lg);position:relative;
+  max-height:86vh;overflow:auto;animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.98);opacity:0;}to{transform:none;opacity:1;}}
+.modal h3{color:var(--brand);margin-bottom:.6rem;padding-right:2rem;}
+.modal p{font-size:.92rem;color:var(--ink-2);}
+.modal .close{
+  position:absolute;right:.8rem;top:.7rem;background:var(--bg);border:1px solid var(--line);
+  width:34px;height:34px;border-radius:50%;font-size:1.1rem;cursor:pointer;color:var(--ink-2);line-height:1;
+}
+.modal .close:hover{background:var(--brand-soft);color:var(--brand);}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;
+  font-size:.96rem;color:var(--ink);padding:.95rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand);background:var(--brand-soft);}
+.faq-q .arrow{transition:transform .22s;color:var(--gold);flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.9rem;color:var(--ink-2);}
+.faq-a.open{display:block;}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(120deg,#1b3a5c,#2b5f8e);color:#fff;
+  border-radius:18px;padding:2.2rem 1.8rem;text-align:center;
+  box-shadow:var(--shadow-lg);
+}
+.subscribe h2{color:#fff;margin-bottom:.4rem;}
+.subscribe p{color:#cfe0ef;max-width:38em;margin:0 auto 1.2rem;font-size:.94rem;}
+.sub-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;}
+.sub-form input{
+  border:0;border-radius:11px;padding:.72em 1em;font:inherit;font-size:.92rem;
+  min-width:min(280px,80vw);background:#fff;color:var(--ink);
+}
+.sub-form input:focus{outline:3px solid var(--gold);outline-offset:2px;}
+.sub-msg{font-size:.86rem;margin-top:.8rem;color:#ffe6a8;min-height:1.4em;}
+
+/* 页脚 */
+footer.site-footer{background:#12283d;color:#a9c1d6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer-grid h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.footer-grid p,.footer-grid li{font-size:.85rem;line-height:1.9;}
+.footer-grid a{color:#a9c1d6;}
+.footer-grid a:hover{color:var(--gold);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#89a3ba;
+}
+
+/* 浮动按钮 */
+.fab-col{position:fixed;right:1rem;bottom:1.2rem;display:grid;gap:.55rem;z-index:120;}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow-lg);display:grid;place-items:center;transition:transform .18s,background .18s,color .18s;
+}
+.fab:hover{background:var(--brand);color:#fff;transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7em 1.2em;border-radius:11px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.4rem 0 2rem;}
+  .quote-list{grid-template-columns:repeat(4,1fr);}
+  .news-grid{grid-template-columns:repeat(2,1fr);}
+  .chain{grid-template-columns:repeat(2,1fr);}
+  .experts-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  html{scroll-padding-top:64px;}
+  .nav-toggle{display:inline-flex;}
+  nav.main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;padding:.6rem .8rem 1rem;gap:.2rem;}
+  nav.main-nav a{padding:.75em .9em;}
+  .header-inner{padding:.6rem 0;position:relative;}
+  .quote-list{grid-template-columns:repeat(2,1fr);}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .news-grid{grid-template-columns:1fr;}
+  .analysis-grid{grid-template-columns:1fr;}
+  .chain{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;padding:1.1rem;}
+  .experts-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .topbar .container{font-size:.74rem;}
+}
+@media (max-width:480px){
+  .logo{font-size:1.05rem;}
+  .quote-panel{padding:.9rem;}
+  body{font-size:.96rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>交易日历 · 上海 <strong id="todayText">2026年12月3日</strong></span>
+    <span>金属资讯网 · 行情数据仅供研究参考，不构成投资建议</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="金属资讯网 首页">
+      <span class="mark" aria-hidden="true">Me</span>
+      <span>金属<span class="accent">资讯网</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#market" aria-current="true">行情速览</a></li>
+        <li><a href="#news">行业要闻</a></li>
+        <li><a href="#analysis">品种解析</a></li>
+        <li><a href="#chain">产业链</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#experts">研究团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">金属资讯网 · <em>看透每一种金属的价格脉搏</em></h1>
+        <p class="lead">从铜、铝、锌、镍到螺纹钢与黄金白银，金属资讯网汇聚期货与现货行情、港口库存、冶炼开工与终端需求数据，用结构化的资讯与图表，帮助采购、贸易与研究人员在波动中找到确定的判断依据。</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#news">浏览今日要闻</a>
+          <a class="btn btn-ghost" href="#market">查看金属行情</a>
+        </div>
+      </div>
+      <div class="quote-panel" id="market" aria-labelledby="quoteTitle">
+        <h2 id="quoteTitle">金属行情速览 <small>单位：元/吨 · 盘中参考</small></h2>
+        <div class="quote-list" id="quoteList">
+          <div class="quote-item">
+            <span class="name">沪铜主力<span class="unit">CU2602</span></span>
+            <span class="val"><span class="price">78,640</span><span class="chg up">▲ +0.86%</span></span>
+          </div>
+          <div class="quote-item">
+            <span class="name">沪铝主力<span class="unit">AL2602</span></span>
+            <span class="val"><span class="price">20,315</span><span class="chg up">▲ +0.42%</span></span>
+          </div>
+          <div class="quote-item">
+            <span class="name">螺纹钢主力<span class="unit">RB2605</span></span>
+            <span class="val"><span class="price">3,412</span><span class="chg down">▼ -0.38%</span></span>
+          </div>
+          <div class="quote-item">
+            <span class="name">沪镍主力<span class="unit">NI2602</span></span>
+            <span class="val"><span class="price">124,880</span><span class="chg down">▼ -1.05%</span></span>
+          </div>
+          <div class="quote-item">
+            <span class="name">沪锌主力<span class="unit">ZN2602</span></span>
+            <span class="val"><span class="price">23,745</span><span class="chg up">▲ +0.53%</span></span>
+          </div>
+          <div class="quote-item">
+            <span class="name">黄金主力<span class="unit">AU2602</span></span>
+            <span class="val"><span class="price">612.4</span><span class="chg up">▲ +0.29%</span></span>
+          </div>
+          <div class="quote-item">
+            <span class="name">铁矿石<span class="unit">I2605</span></span>
+            <span class="val"><span class="price">782.5</span><span class="chg down">▼ -0.61%</span></span>
+          </div>
+          <div class="quote-item">
+            <span class="name">工业硅<span class="unit">SI2602</span></span>
+            <span class="val"><span class="price">11,920</span><span class="chg up">▲ +1.12%</span></span>
+          </div>
+        </div>
+        <p class="quote-note">以上为当日盘中参考价格，最终结算以交易所与现货成交为准，数据每交易日更新。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <div class="stats" aria-label="平台覆盖数据">
+    <div class="container stats-grid">
+      <div>
+        <div class="stat-num">128<i>+</i></div>
+        <div class="stat-label">覆盖金属品种与规格</div>
+      </div>
+      <div>
+        <div class="stat-num">46<i>家</i></div>
+        <div class="stat-label">合作产业数据源</div>
+      </div>
+      <div>
+        <div class="stat-num">17<i>年</i></div>
+        <div class="stat-label">金属资讯持续跟踪经验</div>
+      </div>
+      <div>
+        <div class="stat-num">24<i>万</i></div>
+        <div class="stat-label">月均订阅与回访用户</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 要闻 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Market News</span>
+        <h2 id="newsTitle">金属要闻与价格走势观察</h2>
+        <p>按品种筛选当日金属资讯，查看价格变化、库存动态与下游采购节奏，点击「展开解读」可查看每条要闻的要点判断。</p>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <input type="search" id="newsSearch" placeholder="搜索品种或关键词，如 铜、库存、出口" aria-label="搜索金属资讯">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagList" role="group" aria-label="按品种筛选">
+          <button type="button" class="tag active" data-tag="all">全部</button>
+          <button type="button" class="tag" data-tag="铜">铜</button>
+          <button type="button" class="tag" data-tag="铝">铝</button>
+          <button type="button" class="tag" data-tag="钢">钢</button>
+          <button type="button" class="tag" data-tag="镍锂">镍锂</button>
+          <button type="button" class="tag" data-tag="贵金属">贵金属</button>
+        </div>
+      </div>
+      <p class="filter-hint" id="filterHint">当前显示全部 6 条资讯</p>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="card" data-tags="铜" data-text="沪铜 库存 冶炼 电线电缆 电网 需求">
+          <figure>
+            <img src="https://picsum.photos/seed/copper01/640/400" alt="铜杆卷料在仓库中整齐码放，用于展示沪铜库存与冶炼供应" loading="lazy">
+            <span class="cat">铜</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#news">沪铜高位震荡：冶炼检修与电网订单共振</a></h3>
+            <p class="card-meta">2026年12月3日 · 铜品种组</p>
+            <p>华东冶炼厂集中检修叠加年末电网与电线电缆订单交付，社会库存回落至阶段低位。金属资讯网跟踪显示，现货升水保持坚挺，下游对高价接受度成为短期关键。</p>
+            <div class="detail">要点：检修产能影响约四周，到货节奏偏紧；下游采购以刚需为主，接单价随升水波动；需关注进口到港与冶炼利润修复速度对后续供应的扰动。</div>
+            <div class="card-foot">
+              <div class="actions">
+                <button type="button" class="icon-btn like-btn" data-count="128">👍 128</button>
+                <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+              <button type="button" class="detail-toggle" aria-expanded="false">展开解读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="铝" data-text="沪铝 光伏 型材 库存 氧化铝 电解铝">
+          <figure>
+            <img src="https://picsum.photos/seed/alumi02/640/400" alt="铝型材挤压车间生产线，对应沪铝与型材需求资讯" loading="lazy">
+            <span class="cat">铝</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#news">电解铝库存去化，型材与光伏边框订单回暖</a></h3>
+            <p class="card-meta">2026年12月3日 · 铝品种组</p>
+            <p>主流仓库铝锭库存周环比下降，光伏边框与建筑型材排产略有回升。氧化铝成本端高位松动，为电解铝利润释放空间，但冬季限产预期仍限制供给弹性。</p>
+            <div class="detail">要点：库存去化节奏决定升贴水方向；型材加工费维持低位，订单集中在头部企业；成本端关注氧化铝与电力价格变化对利润的影响。</div>
+            <div class="card-foot">
+              <div class="actions">
+                <button type="button" class="icon-btn like-btn" data-count="96">👍 96</button>
+                <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+              <button type="button" class="detail-toggle" aria-expanded="false">展开解读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="钢" data-text="螺纹钢 钢材价格 钢厂 出口 基建 铁矿石">
+          <figure>
+            <img src="https://picsum.photos/seed/steel03/640/400" alt="热轧钢卷在厂房内堆叠，展示钢材价格与钢厂排产情况" loading="lazy">
+            <span class="cat">钢</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#news">钢材价格窄幅调整，钢厂利润与出口订单分化</a></h3>
+            <p class="card-meta">2026年12月2日 · 黑色品种组</p>
+            <p>螺纹钢与热卷现货报价小幅回落，铁矿石到港量增加使成本支撑减弱。出口订单保持一定韧性，但北方施工进入淡季，建筑钢材成交环比走弱。</p>
+            <div class="detail">要点：钢厂检修与产量调节是价格中枢的核心变量；出口利润高于内销，部分资源转向外销；需关注冬储政策与库存累积速度。</div>
+            <div class="card-foot">
+              <div class="actions">
+                <button type="button" class="icon-btn like-btn" data-count="74">👍 74</button>
+                <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+              <button type="button" class="detail-toggle" aria-expanded="false">展开解读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="镍锂" data-text="镍 锂 三元材料 电池 硫酸镍 碳酸锂">
+          <figure>
+            <img src="https://picsum.photos/seed/nickel04/640/400" alt="锂电池极片与金属镍原料特写，对应镍锂价格走势资讯" loading="lazy">
+            <span class="cat">镍锂</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#news">镍价承压回落，锂盐供需边际改善</a></h3>
+            <p class="card-meta">2026年12月2日 · 新能源金属组</p>
+            <p>镍供应宽松预期压制价格，硫酸镍成交偏清淡；碳酸锂在部分盐湖产能检修后现货报价企稳，电池厂年末备货节奏成为价格企稳的主要支撑。</p>
+            <div class="detail">要点：镍环节关注不锈钢与三元材料双线需求；锂环节库存向产业链下游转移；新能源金属波动较大，采购宜分批锁定。</div>
+            <div class="card-foot">
+              <div class="actions">
+                <button type="button" class="icon-btn like-btn" data-count="88">👍 88</button>
+                <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+              <button type="button" class="detail-toggle" aria-expanded="false">展开解读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="贵金属" data-text="黄金 白银 贵金属 汇率 避险 央行购金">
+          <figure>
+            <img src="https://picsum.photos/seed/gold05/640/400" alt="金条与银锭陈列，展示贵金属行情与央行购金话题" loading="lazy">
+            <span class="cat">贵金属</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#news">黄金避险属性延续，白银工业需求提供弹性</a></h3>
+            <p class="card-meta">2026年12月1日 · 贵金属组</p>
+            <p>汇率波动与利率预期变化使黄金维持高位运行，央行购金与机构配置构成底部支撑；白银在光伏与电子需求带动下波动中枢上移，但仍受宏观情绪牵制。</p>
+            <div class="detail">要点：黄金看实际利率与避险情绪的双向博弈；白银看工业库存与光伏装机节奏；贵金属波动放大，需注意仓位管理。</div>
+            <div class="card-foot">
+              <div class="actions">
+                <button type="button" class="icon-btn like-btn" data-count="113">👍 113</button>
+                <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+              <button type="button" class="detail-toggle" aria-expanded="false">展开解读</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="铜 铝" data-text="金属资讯网 有色金属 期货 现货 升贴水 产业数据">
+          <figure>
+            <img src="https://picsum.photos/seed/data06/640/400" alt="金属资讯网行情数据屏幕，展示有色金属价格曲线与产业数据" loading="lazy">
+            <span class="cat">综合</span>
+          </figure>
+          <div class="card-body">
+            <h3><a href="#news">金属资讯网发布年度有色金属供需平衡观察</a></h3>
+            <p class="card-meta">2026年12月1日 · 数据研究组</p>
+            <p>报告显示有色金属整体供给端弹性有限，新能源与电网投资贡献主要增量需求，升贴水结构反映出区域间供需分化，采购端更重视交付稳定性与成本可控性。</p>
+            <div class="detail">要点：铜铝供需缺口由阶段性转向结构性；库存分布不均抬升物流成本；建议下游企业建立组合式采购与风险对冲机制。</div>
+            <div class="card-foot">
+              <div class="actions">
+                <button type="button" class="icon-btn like-btn" data-count="142">👍 142</button>
+                <button type="button" class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+              <button type="button" class="detail-toggle" aria-expanded="false">展开解读</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的金属资讯，请更换关键词或选择其他品种标签。</p>
+    </div>
+  </section>
+
+  <!-- 品种解析 -->
+  <section id="analysis" class="alt" aria-labelledby="analysisTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Analysis</span>
+        <h2 id="analysisTitle">主要金属品种价格解析</h2>
+        <p>从成本、库存、需求与进口结构四个维度，理解铜、铝、钢材与新能源金属的价格形成逻辑。</p>
+      </div>
+      <div class="analysis-grid">
+        <article class="analysis-card">
+          <h3>铜：供应弹性与电网投资</h3>
+          <p>铜价的核心矛盾集中在矿端供应增速与精炼产能投放的错配。国内冶炼检修、进口到港节奏和社会库存变化共同决定现货升水；下游电线电缆、电网与新能源汽车用铜保持稳定增量，地产相关需求偏弱。金属资讯网持续跟踪冶炼利润与现货成交，为采购企业提供节奏判断。</p>
+          <table class="mini-table">
+            <caption style="caption-side:bottom;text-align:left;font-size:.78rem;color:#6b7887;padding-top:.5rem;">近期铜产业参考指标</caption>
+            <thead><tr><th>指标</th><th>最新值</th></tr></thead>
+            <tbody>
+              <tr><td>电解铜社会库存</td><td>12.8 万吨</td></tr>
+              <tr><td>精铜现货升水</td><td>+185 元/吨</td></tr>
+              <tr><td>冶炼厂开工率</td><td>86.4%</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="analysis-card">
+          <h3>铝：低成本产能与终端轻量化</h3>
+          <p>铝价受电解铝运行产能、电力成本与氧化铝价格的共同影响。当前运行产能接近政策上限，供给弹性有限，库存变化与型材加工费成为观察需求的关键。光伏边框、汽车轻量化与包装用铝稳步增长，建筑型材仍在修复途中。看铝价，需同时盯住库存去化与成本端松动幅度。</p>
+          <table class="mini-table">
+            <caption style="caption-side:bottom;text-align:left;font-size:.78rem;color:#6b7887;padding-top:.5rem;">近期铝产业参考指标</caption>
+            <thead><tr><th>指标</th><th>最新值</th></tr></thead>
+            <tbody>
+              <tr><td>铝锭库存</td><td>54.2 万吨</td></tr>
+              <tr><td>氧化铝报价</td><td>2,860 元/吨</td></tr>
+              <tr><td>铝型材开工率</td><td>62.7%</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="analysis-card">
+          <h3>钢材：产量调节与淡旺季切换</h3>
+          <p>钢材价格处于成本支撑与需求淡季的拉锯之中。铁矿石与焦炭价格决定成本线，钢厂检修和产量调节决定供给节奏，基建与制造业需求决定库存累积速度。螺纹钢看建筑需求与冬储政策，热卷看制造业订单与出口，出口利润变化往往是内外盘价差的先行信号。</p>
+          <table class="mini-table">
+            <caption style="caption-side:bottom;text-align:left;font-size:.78rem;color:#6b7887;padding-top:.5rem;">近期钢材参考指标</caption>
+            <thead><tr><th>指标</th><th>最新值</th></tr></thead>
+            <tbody>
+              <tr><td>螺纹钢社会库存</td><td>398 万吨</td></tr>
+              <tr><td>高炉开工率</td><td>82.1%</td></tr>
+              <tr><td>热卷出口均价</td><td>512 美元/吨</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="analysis-card">
+          <h3>镍锂：新能源链条的弹性来源</h3>
+          <p>镍与锂的价格受供应扩张节奏与电池需求共同驱动。镍方面，不锈钢需求与三元材料高镍化是两条主线；锂方面，盐湖与锂辉石供应变化直接影响碳酸锂报价。价格下行阶段，高成本产能退出速度决定底部位置；价格企稳阶段，电池厂备货节奏决定反弹持续性。</p>
+          <table class="mini-table">
+            <caption style="caption-side:bottom;text-align:left;font-size:.78rem;color:#6b7887;padding-top:.5rem;">近期新能源金属参考指标</caption>
+            <thead><tr><th>指标</th><th>最新值</th></tr></thead>
+            <tbody>
+              <tr><td>硫酸镍报价</td><td>27,400 元/吨</td></tr>
+              <tr><td>电池级碳酸锂</td><td>76,500 元/吨</td></tr>
+              <tr><td>三元前驱体产量</td><td>6.1 万吨/月</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产业链 -->
+  <section id="chain" aria-labelledby="chainTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Value Chain</span>
+        <h2 id="chainTitle">从矿山到终端：金属产业链的四个环节</h2>
+        <p>金属资讯网以产业链视角组织数据与资讯，帮助不同位置的参与者找到与之匹配的价格参照与风险提示。</p>
+      </div>
+      <div class="chain">
+        <article class="chain-step">
+          <h3>资源与矿山</h3>
+          <p>铜精矿、铝土矿、锂辉石与铁矿石的供应弹性，决定产业链的成本起点。金属资讯网跟踪矿山发运、品位变化与长单谈判，让上游供给扰动提前被看见。</p>
+        </article>
+        <article class="chain-step">
+          <h3>冶炼与压延</h3>
+          <p>冶炼利润、检修安排与加工费水平直接影响中间品供应，是价格传导的关键中间环节。关注开工率与库存分布，有助于判断供给收紧与放松的时点。</p>
+        </article>
+        <article class="chain-step">
+          <h3>贸易与仓储</h3>
+          <p>升贴水、港口库存与物流周期反映区域供需差异。贸易环节的库存策略与交割安排，往往在现货紧张时放大价格波动，也在宽松时平抑波动。</p>
+        </article>
+        <article class="chain-step">
+          <h3>终端应用</h3>
+          <p>电网、新能源、汽车、家电与建筑需求构成金属消费的主体。终端排产与订单周期决定采购节奏，是判断需求真实强弱最有价值的前瞻信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务能力 -->
+  <section id="services" class="alt" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Platform</span>
+        <h2 id="servicesTitle">金属资讯网提供什么</h2>
+        <p>面向采购、贸易、研究与企业决策者，提供从行情监测到风险提示的一体化信息服务。</p>
+      </div>
+      <div class="feature">
+        <figure>
+          <img src="https://picsum.photos/seed/platform07/800/600" alt="金属资讯网数据看板界面，展示铜铝钢材价格曲线与库存图表" loading="lazy">
+        </figure>
+        <div>
+          <h3>行情、资讯与数据的统一入口</h3>
+          <p>金属资讯网把分散在交易所、现货市场、港口与企业端的金属价格信息整合为清晰的数据结构，让使用者不必在多个渠道之间反复核对，就能获得一致的价格参照和需求判断。</p>
+          <ul class="checklist">
+            <li>覆盖铜、铝、锌、镍、钢、金、银等常见品种的连续行情跟踪</li>
+            <li>每日要闻与深度解析，标注数据来源与观察周期</li>
+            <li>库存、开工率、加工费与升贴水等产业指标可视化呈现</li>
+            <li>按品种与用途筛选的个性化资讯订阅与提醒</li>
+            <li>面向企业采购的价格节奏建议与风险提示</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 研究团队 -->
+  <section id="experts" aria-labelledby="expertsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Team</span>
+        <h2 id="expertsTitle">研究与编辑团队</h2>
+        <p>金属资讯网的内容由覆盖有色金属、黑色金属与贵金属方向的研究人员共同维护，坚持数据可追溯、判断有依据。</p>
+      </div>
+      <div class="experts-grid">
+        <article class="expert">
+          <img src="https://picsum.photos/seed/person11/200/200" alt="金属资讯网有色金属研究员沈亦舟的头像" loading="lazy">
+          <h3>沈亦舟</h3>
+          <div class="role">有色金属首席研究员</div>
+          <p>专注铜铝供需平衡与库存周期研究，长期跟踪冶炼开工与下游采购节奏，擅长从现货升贴水中识别供需拐点。</p>
+          <button type="button" class="btn btn-primary modal-trigger" data-target="modalExpert">查看简介</button>
+        </article>
+        <article class="expert">
+          <img src="https://picsum.photos/seed/person12/200/200" alt="金属资讯网黑色金属研究员贺明川的头像" loading="lazy">
+          <h3>贺明川</h3>
+          <div class="role">黑色金属研究主管</div>
+          <p>研究钢材价格与铁矿石成本结构，关注钢厂产量调节与出口价差变化，为制造企业提供采购窗口期判断。</p>
+          <button type="button" class="btn btn-primary modal-trigger" data-target="modalExpert">查看简介</button>
+        </article>
+        <article class="expert">
+          <img src="https://picsum.photos/seed/person13/200/200" alt="金属资讯网新能源金属分析师林知远的头像" loading="lazy">
+          <h3>林知远</h3>
+          <div class="role">新能源金属分析师</div>
+          <p>覆盖镍、锂、钴等电池金属，关注资源端投产节奏与电池厂备货行为，擅长拆解新能源链条的供需弹性。</p>
+          <button type="button" class="btn btn-primary modal-trigger" data-target="modalExpert">查看简介</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于金属资讯网的常见问题</h2>
+        <p>点击问题即可展开查看说明，如未找到答案，可通过页面底部入口提交需求。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">金属资讯网的行情数据更新频率如何？<span class="arrow">▾</span></button>
+          <div class="faq-a">主要品种行情在交易时段内持续更新，产业指标、库存与开工率数据按日或按周更新。页面中的价格属于参考数据，实际结算请以交易所与现货成交为准。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">如何按品种订阅金属资讯？<span class="arrow">▾</span></button>
+          <div class="faq-a">在要闻区使用品种标签筛选后，可配合页面底部的订阅入口提交关注品种，我们将按您选择的铜、铝、钢材、镍锂或贵金属方向推送摘要资讯。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">网站中的价格解析是否构成投资建议？<span class="arrow">▾</span></button>
+          <div class="faq-a">金属资讯网提供的是基于公开数据的研究性解析与信息整理，不构成任何投资或交易建议。使用者应结合自身情况独立判断并承担相应风险。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">企业可以提交自己的产业数据吗？<span class="arrow">▾</span></button>
+          <div class="faq-a">欢迎有实际产业数据的机构与我们联系。您可通过页面底部的投稿入口提交数据说明，编辑团队会核对口径与更新频率后进行整合。</div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">为什么同一品种在不同页面报价有差异？<span class="arrow">▾</span></button>
+          <div class="faq-a">差异通常来自结算时间、交货地点、品级规格与含税口径不同。金属资讯网会在每条资讯中尽量注明口径，建议在比较价格时先确认相同基准。</div>
+        </div>
+      </div>
+      <div style="margin-top:1.4rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button type="button" class="btn btn-primary modal-trigger" data-target="modalSubmit">提交数据或内容投稿</button>
+        <button type="button" class="btn btn-gold" id="copyLinkBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="subscribe">
+        <h2 id="subTitle">订阅每日金属资讯摘要</h2>
+        <p>填写邮箱，获取铜、铝、钢材与新能源金属的每日价格变化与要点提示。金属资讯网会尊重您的隐私，仅用于资讯推送。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input type="email" id="subEmail" name="email" placeholder="请输入您的邮箱，例如 name@company.com" required>
+          <button type="submit" class="btn btn-gold">立即订阅</button>
+        </form>
+        <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>金属资讯网</h3>
+        <p>以数据为基础的金属行情与产业资讯平台，覆盖有色金属、黑色金属、新能源金属与贵金属，为采购、贸易与研究提供清晰的价格参照。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#market">金属行情速览</a></li>
+          <li><a href="#news">行业要闻</a></li>
+          <li><a href="#analysis">品种解析</a></li>
+          <li><a href="#chain">产业链环节</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>品种入口</h3>
+        <ul>
+          <li><a href="#news">铜价走势</a></li>
+          <li><a href="#news">铝价分析</a></li>
+          <li><a href="#news">钢材价格</a></li>
+          <li><a href="#news">贵金属行情</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>编辑邮箱：editor@metalnews.example</li>
+          <li>数据合作：data@metalnews.example</li>
+          <li>工作时间：周一至周五 9:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 金属资讯网 版权所有</span>
+      <span>行情与解析内容仅供研究参考，不构成投资建议</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-col">
+  <button type="button" class="fab" id="backTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<!-- 专家弹窗 -->
+<div class="modal-mask" id="modalExpert" role="dialog" aria-modal="true" aria-labelledby="expertModalTitle">
+  <div class="modal">
+    <button type="button" class="close modal-close" aria-label="关闭弹窗">×</button>
+    <h3 id="expertModalTitle">研究团队简介</h3>
+    <p>金属资讯网研究团队由有色金属、黑色金属与新能源金属三个方向的研究人员组成，日常以库存、开工率、现货升贴水与终端排产为核心观察指标，形成对金属价格走势的结构化判断。</p>
+    <p>团队成员长期深入冶炼厂、仓库与下游企业调研，强调数据可追溯与结论可验证。所有公开解析均以公开信息与行业数据为基础，仅用于信息交流与研究参考。</p>
+    <p>如需就某一品种展开交流，可通过编辑邮箱与我们联系。</p>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="modalSubmit" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button type="button" class="close modal-close" aria-label="关闭弹窗">×</button>
+    <h3 id="submitModalTitle">提交数据或内容投稿</h3>
+    <p>欢迎冶炼企业、贸易商与研究机构向金属资讯网提交产业数据、市场观察或价格信息。请说明数据口径、更新时间与适用范围，编辑团队会在核对后回复。</p>
+    <p>提交入口：data@metalnews.example（请注明「金属资讯网投稿」）。</p>
+    <p>所有投稿内容将在核实后决定是否公开引用，我们对数据来源与口径保持审慎。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#organization",
+      "name": "金属资讯网",
+      "url": "https://www.metalnews.example/",
+      "description": "金属资讯网提供有色金属、黑色金属与贵金属实时行情、价格走势分析、产业链数据与行业要闻。",
+      "foundingDate": "2009",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "editorial",
+        "email": "editor@metalnews.example"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "金属资讯网",
+      "url": "https://www.metalnews.example/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@id": "#organization"},
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.metalnews.example/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "金属资讯网的行情数据更新频率如何？",
+          "acceptedAnswer": {"@type": "Answer", "text": "主要品种行情在交易时段内持续更新，产业指标、库存与开工率数据按日或按周更新。"}
+        },
+        {
+          "@type": "Question",
+          "name": "如何按品种订阅金属资讯？",
+          "acceptedAnswer": {"@type": "Answer", "text": "在要闻区使用品种标签筛选后，可配合页面底部的订阅入口提交关注品种。"}
+        },
+        {
+          "@type": "Question",
+          "name": "网站中的价格解析是否构成投资建议？",
+          "acceptedAnswer": {"@type": "Answer", "text": "金属资讯网提供的是基于公开数据的研究性解析与信息整理，不构成任何投资或交易建议。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 当前日期 */
+  document.getElementById('todayText').textContent = '2026年12月3日';
+
+  /* 要闻筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('#tagList .tag'));
+  var searchInput = document.getElementById('newsSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var filterHint = document.getElementById('filterHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagMatch = currentTag === 'all' || card.getAttribute('data-tags').indexOf(currentTag) !== -1;
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var kwMatch = !kw || text.indexOf(kw) !== -1;
+      var ok = tagMatch && kwMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+    filterHint.textContent = '当前显示' + shown + '条资讯' + (currentTag === 'all' ? '' : '（品种：' + currentTag + '）') + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      currentTag = t.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按“' + (searchInput.value.trim() || '全部') + '”筛选金属资讯');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '👍 ' : '👍 ') + (liked ? base + 1 : base);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这条金属资讯点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏，可在订阅中持续跟踪' : '已取消收藏');
+    });
+  });
+
+  /* 展开解读 */
+  document.querySelectorAll('.detail-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.card');
+      var detail = card.querySelector('.detail');
+      var open = detail.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起解读' : '展开解读';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var ans = q.nextElementSibling;
+      var open = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', open ? 'false' : 'true');
+      ans.classList.toggle('open', !open);
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    var closeBtn = m.querySelector('.close');
+    if(closeBtn) closeBtn.focus();
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAllModals(){
+    document.querySelectorAll('.modal-mask.open').forEach(function(m){ m.classList.remove('open'); });
+    document.body.style.overflow = '';
+  }
+  document.querySelectorAll('.modal-trigger').forEach(function(b){
+    b.addEventListener('click', function(){ openModal(b.getAttribute('data-target')); });
+  });
+  document.querySelectorAll('.modal-close').forEach(function(b){
+    b.addEventListener('click', closeAllModals);
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m) closeAllModals(); });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(ok){
+      showToast(ok ? '链接已复制，可分享给同事' : '复制失败，请手动复制地址栏链接');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ done(true); }).catch(function(){ done(false); });
+    } else {
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        done(ok);
+      }catch(err){ done(false); }
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = subEmail.value.trim();
+    if(!val || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@company.com';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功，金属资讯网将向 ' + val + ' 推送每日行情摘要。';
+    subEmail.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+  }
+  window.addEventListener('scroll', setActive, { passive: true });
+  setActive();
+})();
+</script>
+</body>
+</html>
